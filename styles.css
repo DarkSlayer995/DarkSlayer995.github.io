@@ -112,6 +112,8 @@ h3 { font-size: 18px; line-height: 1.4; font-weight: 600; letter-spacing: -.4px;
 .org-icon { display: grid; place-items: center; flex: 0 0 60px; width: 60px; height: 60px; padding: 8px; border: 1px solid #62ddf221; background: #62ddf208; color: var(--cyan); border-radius: 9px; }
 .org-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .card-index { font: 12px var(--mono); color: #9aabc1; }
+.experience-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.experience-status { padding: 3px 7px; border: 1px solid var(--line); border-radius: 4px; background: #ffffff02; color: #aebed2; font-size: 11px; line-height: 1.5; }
 .experience-card h3 { font-size: 19px; }
 .experience-card .role { color: var(--cyan); font-size: 14px; line-height: 1.6; margin: 8px 0 20px; min-height: 3.2em; }
 .experience-card > p:not(.role) { font-size: 15px; color: #b3c0d2; line-height: 1.65; margin: 0 0 26px; }
