@@ -125,7 +125,7 @@ h1 { margin: 0; font-size: clamp(7rem, 13vw, 11rem); line-height: .96; letter-sp
 [data-domain="analysis"] .org-icon { border-color: #ff334e30; background: #ff334e05; }
 .experience-card h3 { font-size: 1.25rem; }
 .experience-card .role { color: var(--blue-text); font-size: .9375rem; line-height: 1.6; margin: 8px 0 22px; min-height: 3.2em; }
-.experience-card[data-domain="analysis"] .role { color: var(--red-text); }
+.experience-card:not(.past-experience) .role { color: var(--red-text); }
 .experience-card > p { font-size: 1rem; line-height: 1.75; color: #b0bdcf; margin: 0 0 28px; }
 .card-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
 .card-tags span, .technical-tags li, .project-footer > span { border: 1px solid var(--line); border-radius: 4px; background: #ffffff02; padding: 4px 9px; color: #b3c0d2; font-size: .75rem; line-height: 1.6; }
