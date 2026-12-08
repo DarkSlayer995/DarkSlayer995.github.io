@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="ambient"><stop stop-color="#326aff" stop-opacity=".12"/><stop offset="1" stop-color="#080b13" stop-opacity="0"/></radialGradient>
+    <linearGradient id="surface" x1="210" y1="170" x2="400" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#151b2a"/><stop offset="1" stop-color="#0a101c"/></linearGradient>
+    <linearGradient id="core"><stop stop-color="#ff334e"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" stroke="#94a3b8" stroke-opacity=".06"/></pattern>
+  </defs>
+  <style>.radar{transform-origin:300px 300px;animation:rotate 55s linear infinite}.scan{animation:pulse 6s ease-in-out infinite}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.radar,.scan{animation:none}}</style>
+  <rect x="30" y="30" width="540" height="540" fill="url(#grid)"/><circle cx="300" cy="300" r="285" fill="url(#ambient)"/>
+  <g stroke="#6e819f"><circle cx="300" cy="300" r="243" stroke-opacity=".12"/><circle cx="300" cy="300" r="217" stroke-opacity=".16" stroke-dasharray="2 10" class="radar"/><circle cx="300" cy="300" r="178" stroke-opacity=".16"/><path d="M300 37v48m0 430v48M37 300h48m430 0h48" stroke-opacity=".35"/></g>
+  <path d="M93 230a220 220 0 0 1 124-134" stroke="#ff334e" stroke-opacity=".55" stroke-width="2"/><path d="M507 370a220 220 0 0 1-124 134" stroke="#326aff" stroke-opacity=".7" stroke-width="2"/>
+  <g stroke="#72839c" stroke-opacity=".3"><path d="M100 110h40m-20-20v40M460 490h40m-20-20v40M96 490h32v-32M472 142v-32h32"/><path d="M160 300h-35l-25-25H48M440 300h35l25 25h52"/></g>
+  <path d="m300 126 116 47v109c0 91-50 150-116 192-66-42-116-101-116-192V173Z" fill="url(#surface)" stroke="#8092b0" stroke-opacity=".2"/>
+  <path d="m300 126-116 47v109c0 91 50 150 116 192" stroke="#ff334e" stroke-width="2"/><path d="m300 126 116 47v109c0 91-50 150-116 192" stroke="#326aff" stroke-width="2"/>
+  <path d="m300 147-98 39v96c0 77 40 130 98 170 58-40 98-93 98-170v-96Z" stroke="#60779d" stroke-opacity=".22"/>
+  <path d="M300 126v49m0 233v66M184 237h29m174 0h29" stroke="#8194b2" stroke-opacity=".6"/>
+  <path d="M277 264h52m-52 0v74m0-39h39" stroke="url(#core)" stroke-width="7" stroke-linecap="square"/>
+  <path d="M222 237h156M222 365h156" stroke="#326aff" stroke-opacity=".22" stroke-dasharray="3 5"/>
+  <path d="M203 279h194" stroke="url(#core)" stroke-opacity=".55" class="scan"/>
+  <circle cx="126" cy="172" r="4" fill="#ff334e"/><circle cx="475" cy="427" r="4" fill="#60a5fa"/><circle cx="300" cy="57" r="3" fill="#7589a7"/>
+  <g fill="#a5b3c9" font-family="Consolas,monospace" font-size="11" letter-spacing="2"><text x="38" y="58">DETECTION</text><text x="442" y="555">PROTECTION</text><text x="47" y="260" fill="#ff8093">SIGNAL</text><text x="493" y="352" fill="#7eafff">TRUST</text></g>
+</svg>
